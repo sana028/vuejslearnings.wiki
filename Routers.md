@@ -11,7 +11,7 @@ using createrouter it will create routers for the component  and with createwebh
     `]`
 `});`
 
-like above code we need to create router and include that router in main.js .
+like above code we need to create router and add that router in main.js as globally applicapable .
 
 after that we can start using routers using router -view and router -link 
 

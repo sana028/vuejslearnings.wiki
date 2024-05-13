@@ -12,10 +12,15 @@ when we are building a large project handling huge amount data will be tedious. 
 where we are going to reuse these in other components.
 
 using create store we will create a store inside store we will work on
-state : to define the data 
+
+state : to define the data .
+
 getters: it is used like computed properties.
+
 mutations: these are synchronous functions where we write logic to mutate the state data.
+
 actions: actions are asynchronous functions where we mostly include the helper functions like api calls.
+
 modules: in vuex we will have nested store modules also where we used to divide the huge logic into modules which will make easy to us to use these
         on a specific component for specific logic.
 

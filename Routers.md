@@ -1,7 +1,7 @@
 In vue js vue routers are used to navigate from one page to another page 
 
 we will do the navigation in vuejs using vue -router and defining the routers  
-using createrouter it will create router and adding createwebhistory it will handle the previous navigated history paths .
+using createrouter it will create routers for the component  and with createwebhistory it will handle the previous navigated history paths .
   
 `const router = createRouter({`
     `history: createWebHistory(),`

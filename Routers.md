@@ -11,16 +11,16 @@ using createrouter it will create routers for the component  and with createwebh
     `]`
 `});`
 
-like above code we need to create router and add that router in main.js as globally applicapable .
+like above code we need to create router and add that router in main.js as globally applicable .
 
-after that we can start using routers using router -view and router -link 
+once the routers is defined using createStore , we can start working on routers using router -view and router -link 
 
 `use The <router-link>Component`
 
 `for Router link we will provide the path of component like `
 `<router-link to="/home>home</router-link>`
 
-when we click on  link this will navigate and handle the URL to render the specific componet
+when we click on  link this will navigate and handle the URL to render the specific component
 
 
 ### Use The <router-view> Component

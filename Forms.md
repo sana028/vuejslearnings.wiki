@@ -1,5 +1,5 @@
 
-Forms in Vue.js are used for collecting and validating user input. Using form inputs and v-modal in vue.js a two-way binding will created which bind the data with input properties.
+Forms in Vue.js are used for collecting and validating user data. Using form inputs and v-modal in vue.js a two-way binding will be created which bind the data with input properties.
 
 vue formulate is not supporting to vue3.
 

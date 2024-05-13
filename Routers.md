@@ -24,7 +24,7 @@ when we click on  link this will navigate and handle the URL to render the speci
 
 
 `### Use The <router-view> Component`
-To change the content on our page with the new router,  it allows Vue Router to change the URL without reloading the page.
+To change the content on our page with the new router,  it allows router to change the URL without reloading the page.
 using router view  component tells Vue Router where to render the current route component. 
 ` <main>`
     `<RouterView />`
